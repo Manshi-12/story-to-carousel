@@ -1,0 +1,15 @@
+{
+  "name": "manshi-story-to-carousel",
+  "description": "Install story-to-carousel by Manshi Dwivedi: Turn an article, link or idea into a swipeable Instagram or LinkedIn carousel in Canva, with caption and hashtags, tracked in your Notion.",
+  "owner": {
+    "name": "Manshi Dwivedi",
+    "url": "https://github.com/Manshi-12"
+  },
+  "plugins": [
+    {
+      "name": "story-to-carousel",
+      "source": "./",
+      "description": "Turn an article, link or idea into a swipeable Instagram or LinkedIn carousel in Canva, with caption and hashtags, tracked in your Notion."
+    }
+  ]
+}
